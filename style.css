@@ -1,0 +1,390 @@
+* {
+    padding: 0;
+    margin: 0;
+}
+
+body {
+    font-family: "Noto Serif", serif;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+    margin: 10px;
+    box-shadow: rgba(0, 0, 0, 0.15) 1.95px 1.95px 2.6px;
+}
+
+.navbar-links {
+    display: flex;
+    column-gap: 20px;
+
+}
+
+.navbar-links a {
+    text-decoration: none;
+    color: #1D232C;
+}
+
+.navbar-links a:hover {
+    text-decoration: underline;
+    color: #1D232C;
+
+}
+
+.navbar-menu-toggle {
+    display: none;
+}
+
+/* side navbar */
+.side-navbar {
+    background-color: #1D232C;
+    width: 50%;
+    height: 100%;
+    position: fixed;
+    top: 0;
+    left: -60%;
+    padding: 20px;
+    color: white;
+    transition: 2s;
+}
+
+.side-navbar-link {
+    margin-bottom: 30px;
+}
+
+.side-navbar-link a {
+    text-decoration: none;
+    color: white;
+}
+
+.side-navbar-link a:hover {
+    text-decoration: underline;
+    color: white;
+}
+
+/* Header */
+.header {
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    padding: 50px;
+}
+
+.header-button {
+    padding-left: 20px;
+    padding-right: 20px;
+    padding-bottom: 10px;
+    padding-top: 10px;
+    margin-top: 10px;
+    border-radius: 10px;
+    background-color: #1D232C;
+    color: white;
+    cursor: pointer;
+}
+
+.service {
+    padding: 50px 20px;
+    text-align: center;
+}
+
+/* Title & Description */
+.service-container-1 h2 {
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.service-container-1 p {
+    font-size: 16px;
+    color: #555;
+    margin-top: 10px;
+}
+
+/* Service Cards (instead of service-boxes) */
+.service-container-2 {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    margin-top: 30px;
+    gap: 20px;
+}
+
+.service-container-2 div {
+    background: #f9f9f9;
+    padding: 20px;
+    margin: 10px;
+    border-radius: 12px;
+    width: 220px;
+    transition: 0.3s;
+    text-align: center;
+}
+
+.service-container-2 div:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.1);
+}
+
+.service-container-2 i {
+    font-size: 30px;
+    color: #ff4081;
+    margin-bottom: 10px;
+}
+
+/* .service{
+    padding: 20px;
+}
+.service-container-1{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.service-container-2{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+}
+.service-container-2 div{
+    background-color: #f2f4f7;
+    border-radius: 5px;
+    padding: 10px;
+} */
+.new-arrival {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    border-radius: 10px;
+}
+
+.new-arrival-container {
+    position: relative;
+    flex-basis: 20%;
+    border-radius: 10px;
+}
+.new-arrival-container img {
+    border-radius: 12px;  
+}
+
+.new-arrival button {
+    padding-left: 10%;
+    padding-right: 10%;
+    padding-top: 5%;
+    padding-bottom: 5%;
+    margin-top: 10px;
+    color: #1D232C;
+    border: none;
+    border-radius: 10px;
+    position: absolute;
+    top: 75%;
+    left: 18%;
+    cursor: pointer;
+}
+
+.news {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 50px;
+}
+
+.news input {
+    padding: 11px;
+    width: 80vw;
+    margin-bottom: 10px;
+    border: solid black 3px;
+}
+
+.news button {
+    margin-top: 10px;
+    color: #F2F4F7;
+    background-color: #1D232C;
+    border-radius: 10px;
+    padding: 10px;
+}
+
+.footer {
+    margin-top: 20px;
+    padding: 40px;
+    background-color: #1D232C;
+    color: #F2F4F7;
+}
+
+
+
+/* .service {
+    padding: 50px 20px;
+    text-align: center;
+}
+
+.service-container-1 h2 {
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.service-container-1 p {
+    font-size: 16px;
+    color: #555;
+    margin-top: 10px;
+}
+
+.service-boxes {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    margin-top: 30px;
+}
+
+.service-boxes div {
+    background: #f9f9f9;
+    padding: 20px;
+    margin: 10px;
+    border-radius: 12px;
+    width: 220px;
+    transition: 0.3s;
+}
+
+.service-boxes div:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 8px 15px rgba(0,0,0,0.1);
+}
+
+.service-boxes i {
+    font-size: 30px;
+    color: #ff4081;
+    margin-bottom: 10px;
+} */
+
+.product-section {
+    margin-top: 20px;
+}
+
+.product-search {
+    width: 80%;
+    border: solid black 2px;
+    border-radius: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+    margin: auto;
+}
+
+.product-search input {
+    border: none;
+    background-color: transparent;
+    width: 100%;
+}
+
+.product-search input:focus {
+    outline: none;
+}
+
+.products {
+    padding: 20px;
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    justify-content: space-around;
+}
+
+.products-box {
+    text-align: center;
+    flex-basis: 20%;
+
+}
+
+.products-box img {
+    border-radius: 10px;
+}
+
+/* Contact Section */
+.contact-container {
+  max-width: 600px;
+  margin: 50px auto;
+  padding: 30px;
+  background: #1c2230; /* dark background */
+  border-radius: 12px;
+  color: #fff;
+}
+
+.contact-container h2 {
+  font-size: 24px;
+  margin-bottom: 20px;
+  color: #fff;
+}
+
+/* Form Styles */
+.contact-container form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.contact-container label {
+  text-align: left;
+  font-size: 14px;
+  margin-bottom: 5px;
+  color: #ddd;
+}
+
+.contact-container input,
+.contact-container textarea {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 6px;
+  font-size: 15px;
+  background: #fff;
+  color: #333;
+}
+
+.contact-container textarea {
+  min-height: 100px;
+  resize: none;
+}
+
+.contact-container button {
+  padding: 12px;
+  border: none;
+  border-radius: 6px;
+  background: #ff6699;
+  color: #fff;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.contact-container button:hover {
+  background: #e05588;
+}
+img{
+    max-width: 100%;
+    height:auto;
+}
+
+
+/* Media Query */
+
+@media screen and (max-width:700px) {
+    .navbar-menu-toggle {
+        display: block;
+    }
+
+    .navbar-links {
+        display: none;
+    }
+
+    .header-image {
+        display: none;
+    }
+
+    .service-container-1 {
+        display: none;
+    }
+
+    .service-container-2 {
+        flex-direction: column;
+    }
+}
